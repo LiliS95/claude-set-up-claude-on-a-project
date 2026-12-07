@@ -5,6 +5,7 @@ This is a small Express API starter for the Claude Code course, backed by an in-
 ## Commands
 
 - `npm run dev` — start the API with Node watch mode at `http://localhost:3000`
+- `npm start` — start the API normally with Node
 - `npm test` — run the Node test suite
 - `npm run lint` — lint JavaScript files with ESLint
 
